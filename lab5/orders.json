@@ -1,0 +1,1 @@
+[{"order_id": 101, "customer_id": 1, "product": "Laptop", "quantity": 1}, {"order_id": 102, "customer_id": 2, "product": "Phone", "quantity": 2}, {"order_id": 103, "customer_id": 3, "product": "Mouse", "quantity": 3}, {"order_id": 104, "customer_id": 4, "product": "Keyboard", "quantity": 1}]

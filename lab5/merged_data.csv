@@ -1,0 +1,5 @@
+customer_id,name,city,order_id,product,quantity,price,total
+1,Ivan,Kyiv,101,Laptop,1,30000,30000
+2,Petro,Lviv,102,Phone,2,15000,30000
+3,Oleh,Odesa,103,Mouse,3,500,1500
+4,Anna,Kyiv,104,Keyboard,1,1200,1200
